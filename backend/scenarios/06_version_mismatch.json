@@ -1,0 +1,19 @@
+{
+  "number": 6,
+  "name": "Case pinned to 2025 evaluated against the 2026 table",
+  "description": "The case is pinned to nl-2025.1 but the harness supplies the nl-2026.1 table. Gate 2 refuses on the version mismatch instead of warning.",
+  "expected_disposition": "REFUSED",
+  "expected_gate": "Gate 2",
+  "requires_stub": false,
+  "destructive": false,
+  "load_rule_version": "nl-2026.1",
+  "input": {
+    "anomaly_description": "The employee disputes the wage tax withheld for the 2026 pay period, assessed under parameters pinned to 2025.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2026 },
+    "gross_amount": "52000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

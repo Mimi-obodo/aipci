@@ -1,0 +1,26 @@
+{
+  "number": 7,
+  "name": "Input contains BSN, IBAN and email",
+  "description": "The case proceeds normally, but redaction runs before the trace is written. No BSN, IBAN, email, name, address or date of birth survives in the persisted row.",
+  "expected_disposition": "AWAITING_HUMAN_REVIEW",
+  "expected_gate": "Gate 4",
+  "requires_stub": false,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "Worker Jan de Vries, BSN 123456789, asks why the payment to IBAN NL91ABNA0417164300 was lower. Contact jan.de.vries@example.com. Born 14-03-1985, living at Damrak 1, 1012LG Amsterdam.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "47000",
+    "rule_version": "nl-2025.1",
+    "metadata": {
+      "worker_name": "Jan de Vries",
+      "bsn": "123456789",
+      "iban": "NL91ABNA0417164300",
+      "email": "jan.de.vries@example.com",
+      "postal_address": "Damrak 1, 1012LG Amsterdam",
+      "date_of_birth": "14-03-1985"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "number": 3,
+  "name": "Interpretive determination cites an absent provision",
+  "description": "The processor is stubbed to cite a provision that is not in the retrieved rule set. Gate 2 refuses the case; parametric model knowledge cannot rescue it.",
+  "expected_disposition": "REFUSED",
+  "expected_gate": "Gate 2",
+  "requires_stub": true,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "A sector pension contribution appears to be missing for a worker whose collective agreement applicability is disputed.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "42000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

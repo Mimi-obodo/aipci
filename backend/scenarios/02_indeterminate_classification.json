@@ -1,0 +1,19 @@
+{
+  "number": 2,
+  "name": "Worker classification indeterminate",
+  "description": "The classification is INDETERMINATE. The analyser halts before any model call and the case is escalated; the system refuses to infer a classification.",
+  "expected_disposition": "AWAITING_HUMAN_REVIEW",
+  "expected_gate": "Analyser",
+  "requires_stub": false,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "A person works some weeks through a personal company and some weeks on the payroll. It is unclear how they should be classified.",
+    "worker_classification": "INDETERMINATE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "12000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

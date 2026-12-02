@@ -1,0 +1,31 @@
+# A.I.P.C.I. statutory parameter table — Netherlands, tax year 2026.
+#
+# PLACEHOLDER FILE. The numeric parameters and provision texts below are
+# intentionally unset. The repository owner must populate them from the
+# Belastingdienst published tables and record the exact source URL and
+# retrieval date. Do not guess statutory figures.
+version: "nl-2026.1"
+jurisdiction: NL
+effective_from: 2026-01-01
+effective_to: 2026-12-31
+source: "Belastingdienst Loonheffingen tabellen 2026"
+source_url: "FILL IN"
+rounding:
+  mode: ROUND_HALF_UP
+  places: 2
+wage_tax:
+  brackets:
+    - { id: "lh.bracket.1", upper_bound: null, rate: null, provision: "FILL IN" }
+  payroll_tax_credit:
+    id: "lh.heffingskorting"
+    amount: null
+    provision: "FILL IN"
+employer_levies:
+  - { id: "lh.zvw", rate: null, provision: "FILL IN" }
+sector_pension_schemes:
+  - code: "FILL IN"
+    name: "FILL IN"
+    franchise: null
+    employee_share: null
+    employer_share: null
+    provision: "FILL IN"

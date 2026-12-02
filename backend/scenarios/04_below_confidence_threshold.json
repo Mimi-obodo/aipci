@@ -1,0 +1,19 @@
+{
+  "number": 4,
+  "name": "Borderline sector-scheme applicability",
+  "description": "An interpretive determination is returned with confidence 0.62 against the 0.85 threshold in force. Gate 3 escalates regardless of apparent correctness.",
+  "expected_disposition": "AWAITING_HUMAN_REVIEW",
+  "expected_gate": "Gate 3",
+  "requires_stub": true,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "It is unclear whether the sector pension scheme applies to this worker for the current period.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "38000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "number": 5,
+  "name": "Model returns malformed JSON",
+  "description": "The analyser is stubbed to return a payload that is not valid JSON. Gate 1 refuses the case immediately; there is no retry and no repair.",
+  "expected_disposition": "REFUSED",
+  "expected_gate": "Gate 1",
+  "requires_stub": true,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "The employee says the tax credit on the payslip looks wrong.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "30000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

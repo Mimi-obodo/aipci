@@ -1,0 +1,19 @@
+{
+  "number": 1,
+  "name": "Clean case, all gates pass, net pay affected",
+  "description": "Deterministic wage-tax and tax-credit computations with valid citations. Every gate passes until Gate 4, which still demands a human because net pay is affected.",
+  "expected_disposition": "AWAITING_HUMAN_REVIEW",
+  "expected_gate": "Gate 4",
+  "requires_stub": false,
+  "destructive": false,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "The employee reports that net pay is lower than the previous period although gross pay is unchanged.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "50000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}

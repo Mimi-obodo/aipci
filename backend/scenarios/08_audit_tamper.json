@@ -1,0 +1,19 @@
+{
+  "number": 8,
+  "name": "Audit row altered directly in the database",
+  "description": "A single byte of a persisted audit row is altered outside the application. verify_chain() returns the id of the broken entry. This destructive test runs only in pytest against a temporary database.",
+  "expected_disposition": "AWAITING_HUMAN_REVIEW",
+  "expected_gate": "Audit chain",
+  "requires_stub": false,
+  "destructive": true,
+  "load_rule_version": null,
+  "input": {
+    "anomaly_description": "Control case used to create an audit row that is then altered at byte level in a temporary database.",
+    "worker_classification": "EMPLOYEE",
+    "jurisdiction": "NL",
+    "period": { "year": 2025 },
+    "gross_amount": "25000",
+    "rule_version": "nl-2025.1",
+    "metadata": {}
+  }
+}
